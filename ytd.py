@@ -2,10 +2,8 @@
 REQ :
 
 -> youtube_search_python module, for installation : windows -> " py -m pip install youtube-search-python "
-                                                    linux -> " sudo apt install youtube-search-python "
 
 -> yt_dlp module, for installation : windows -> " py -m pip install yt_dlp"
-                                     linux -> " sudo apt install yt_dlp "
 
 -> os module, inbuilt module
 
