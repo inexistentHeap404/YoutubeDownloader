@@ -55,13 +55,9 @@ The next update might feature a GUI.
 
 ```
 Additional Requirements:
-Tkkinter, ttkbootstrap
+Tkinter, ttkbootstrap
 ```
 ## Run is as an App in you Linux machine
-```
-Feature coming soon!!
-```
-
 Here's the next Update, This update features a Tkinter GUI with ttkbootstrap plugin for a more morden Tkinter Experience.
 Enter the Video name and the path to install it and it does it.
 
